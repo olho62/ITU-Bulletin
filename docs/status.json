@@ -1,17 +1,8 @@
 {
-  "built": "2026-12-11T00:23+00:00",
-  "edition": "night",
-  "key": "2026-12-10 night",
+  "built": "2026-12-11T11:38+00:00",
+  "edition": "morning",
+  "key": "2026-12-11 morning",
   "ok": true,
   "summaries": "model",
-  "warnings": [
-    "feed down: Thanet Extra (<urlopen error timed out>)",
-    "feed down: Thanet Extra (<urlopen error timed out>)",
-    "feed down: East Kent Mercury (<urlopen error timed out>)",
-    "no local headlines for Margate",
-    "feed down: Kentish Gazette (<urlopen error timed out>)",
-    "no local headlines for Canterbury",
-    "feed down: Kentish Express (<urlopen error timed out>)",
-    "no local headlines for Ashford"
-  ]
+  "warnings": []
 }
