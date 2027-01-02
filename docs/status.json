@@ -1,10 +1,8 @@
 {
-  "built": "2027-01-01T13:15+00:00",
-  "edition": "afternoon",
-  "key": "2027-01-01 afternoon",
+  "built": "2027-01-02T01:16+00:00",
+  "edition": "night",
+  "key": "2027-01-01 night",
   "ok": true,
   "summaries": "model",
-  "warnings": [
-    "unavailable: https://api.open-meteo.com/v1/forecast (<urlopen error _ssl.c:994: The handshake operation timed out>)"
-  ]
+  "warnings": []
 }
